@@ -10,7 +10,7 @@ The project focuses on implementing ETL processes, data cleansing, transformatio
 ## 🏗️ Data Architecture
 
 The project follows a three-layer Medallion Architecture:
-![Data Architecture](03_Documents/project_data_architecture.png)
+![Data Architecture](Documents/project_data_architecture.png)
 
 ### 1. Bronze Layer – Raw Data
 - Data is ingested from CSV Files into SQL Server Database.
