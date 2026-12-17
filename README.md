@@ -10,6 +10,7 @@ The project focuses on implementing ETL processes, data cleansing, transformatio
 ## 🏗️ Data Architecture
 
 The project follows a three-layer Medallion Architecture:
+![Data Architecture](Documents/project_data_architecture.png)
 
 ### 1. Bronze Layer – Raw Data
 - Data is ingested from CSV Files into SQL Server Database.
@@ -73,11 +74,11 @@ sql-data-warehouse-project/
 - Understand Medallion Architecture.
 - Gain practical experience in SQL-based Data Warehousing.
 
-  ## 📖 Project Overview
-  - Design the architecture: a modern data warehouse with three layers, bronze, silver and gold.
-  - Build the ETL pipelines: load the source files and move the data through the layers.
-  - Model the data: facts and dimensions, ready for reports.
-  - Analyze it: answer business questions with SQL.
+## 📖 Project Overview
+ - Design the architecture: a modern data warehouse with three layers, bronze, silver and gold.
+ - Build the ETL pipelines: load the source files and move the data through the layers.
+ - Model the data: facts and dimensions, ready for reports.
+ - Analyze it: answer business questions with SQL.
 
 ## 🙏 Acknowledgements
 
