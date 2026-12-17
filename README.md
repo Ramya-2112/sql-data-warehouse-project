@@ -42,21 +42,11 @@ The project follows a three-layer Medallion Architecture:
 
 ## 📂 Repository Structure
 
-```text
 sql-data-warehouse-project/
-│
-├── docs/
-│
-├── scripts/
-│   ├── bronze/
-│   ├── silver/
-│   └── gold/
-│
-├── tests/
-│
+├── 01_scripts/                      (bronze, silver, and gold scripts)
+├── 02_test_and_data_cleansing/      (quality checks and cleansing scripts)
+├── 03_documents/                    (architecture diagram and notes)
 └── README.md
-```
-
 ## 🔄 ETL Process
 
 1. Extract raw data from source files.
@@ -91,6 +81,7 @@ This repository represents my practical implementation, learning, and understand
 **Original Learning Resource:** [![Built with Data With Baraa](https://img.shields.io/badge/Built_with-Data_With_Baraa-F5B301?style=for-the-badge)](https://github.com/DataWithBaraa/sql-data-warehouse-project)(https://youtu.be/SSKVgrwhzus)
 
 ## 👩‍💻 Author
-
+Ramya.s
+https://www.linkedin.com/in/ramya-s-41363226a
 Created as part of my journey into Data Engineering and SQL Data Warehousing.
 
