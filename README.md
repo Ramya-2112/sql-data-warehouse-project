@@ -41,12 +41,13 @@ The project follows a three-layer Medallion Architecture:
 - Data Modelling
 
 ## 📂 Repository Structure
-
+```
 sql-data-warehouse-project/
 ├── 01_scripts/                      (bronze, silver, and gold scripts)
 ├── 02_test_and_data_cleansing/      (quality checks and cleansing scripts)
 ├── 03_documents/                    (architecture diagram and notes)
 └── README.md
+```
 ## 🔄 ETL Process
 
 1. Extract raw data from source files.
